@@ -1,27 +1,28 @@
-<img width="300" height="300" src="src/main/resources/ca/qc/bdeb/sim/elekflow/IMGs/LogoDark.png" alt="logo">
+<img width="300" height="300" src="src/main/resources/ca/qc/bdeb/sim/elekflow/IMGs/LogoDark.png" alt="ElekFlow logo">
 
-# Elekflow
+# ElekFlow
 
-## Table des matières
+A desktop app for drawing and simulating electrical circuits, built in Java and JavaFX. ElekFlow was our final-year project in the Computer Science and Mathematics program at Cégep Bois-de-Boulogne (team of 2, February to May 2026).
 
-- [Présentation du projet](#Présentation-du-projet)
-- [Librairies utilisées](#librairies-utilisées)
+This is a fork of [20Vingt-Cent100/ElekFlow](https://github.com/20Vingt-Cent100/ElekFlow), my teammate's repository, which holds the full commit history.
 
-## Présentation du projet
+## My part: the interface and component system
 
+- **JSON-driven component library:** 28 components in 6 categories, defined in JSON, so new components need no Java changes.
+- **Custom JavaFX controls:** draggable component buttons (drag and drop through custom events, hover animations, tooltips) and a properties panel that generates one validated numeric field per electrical property.
+- **Visuals:** about 32 SVG circuit symbols with light and dark themes, and CSS styling for the start and project-creation windows.
+- **Collaboration:** worked on a dedicated interface branch and merged it into main through Git, resolving conflicts along the way.
 
+My teammate built the simulation engine, the wiring, the canvas and the save format.
 
-Elekflow est un projet de finissant du collège Bois-de-Boulogne
-qui devait mélanger l'informatique
-à un domaine des sciences, concrétisant
-ainsi tous nos apprentissages au sein du programme SIM.
+## Tech
 
-## Librairies utilisées
+Java 21, JavaFX, Gradle, JSON (json-simple), SVG (fxsvgimage), EJML for the circuit math, Protocol Buffers for saving projects.
 
-- [JavaFX](https://github.com/openjfx/openjfx.github.io): Librairie utilisée pour l'affichage graphique de ElekFlow
-- [fxsvgimage](https://github.com/hervegirod/fxsvgimage): Librairie de gestion de SVG pour un usage compatible avec JavaFX.
-- [json-simple](https://github.com/cliftonlabs/json-simple): Librairie qui permet l'utilisation de JSON en java.
-- [ejml (Efficient Java Matrix Library)](https://github.com/lessthanoptimal/ejml): Librairie d'algèbre linéaire.
-- [protobuf](https://github.com/protocolbuffers/protobuf): Système d'écriture et lecture de fichier binaires.
+## Run it
 
+Requires JDK 21.
 
+```
+./gradlew run
+```
