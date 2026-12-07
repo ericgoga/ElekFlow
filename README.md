@@ -6,6 +6,14 @@ A desktop app for drawing and simulating electrical circuits, built in Java and 
 
 This is a fork of [20Vingt-Cent100/ElekFlow](https://github.com/20Vingt-Cent100/ElekFlow), my teammate's repository, which holds the full commit history.
 
+![Two circuits built in ElekFlow, with the component library on the left, a component tooltip, and the properties panel on the right](elekflow-circuits.png)
+
+*Two circuits built in ElekFlow: the component library on the left, a tooltip describing a component, and the properties panel (top right) for editing a component's values.*
+
+![ElekFlow start screen with recent projects](elekflow-start-screen.png)
+
+*The start screen, with recent projects and buttons to create or import a project.*
+
 ## My part: the interface and component system
 
 - **JSON-driven component library:** 28 components in 6 categories, defined in JSON, so new components need no Java changes.
